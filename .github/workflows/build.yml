@@ -6,6 +6,7 @@ on:
       - 'KinhBao-2.0-source.zip'
       - 'KinhBao.zip'
       - 'apply_kb_fixes.py'
+      - 'apply_liquid_glass.py'
       - '.github/workflows/build.yml'
   workflow_dispatch:
 
@@ -41,8 +42,10 @@ jobs:
           test -f source/settings.gradle
           test -f source/app/build.gradle
 
-      - name: Apply notification theme and filter fixes
-        run: python3 apply_kb_fixes.py source
+      - name: Apply notification and theme fixes
+        run: |
+          python3 apply_kb_fixes.py source
+          python3 apply_liquid_glass.py source
 
       - name: Build debug APK
         working-directory: source
@@ -51,6 +54,6 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: KinhBao-2.0-theme-fix-debug-apk
+          name: KinhBao-2.1-liquid-glass-debug-apk
           path: source/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
