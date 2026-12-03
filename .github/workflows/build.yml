@@ -5,7 +5,7 @@ on:
     paths:
       - 'KinhBao-2.0-source.zip'
       - 'KinhBao.zip'
-      - 'KinhBao-theme-fix.patch'
+      - 'apply_kb_fixes.py'
       - '.github/workflows/build.yml'
   workflow_dispatch:
 
@@ -41,10 +41,8 @@ jobs:
           test -f source/settings.gradle
           test -f source/app/build.gradle
 
-      - name: Apply notification theme fixes
-        run: |
-          cd source
-          patch -p1 < ../KinhBao-theme-fix.patch
+      - name: Apply notification theme and filter fixes
+        run: python3 apply_kb_fixes.py source
 
       - name: Build debug APK
         working-directory: source
