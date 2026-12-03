@@ -195,4 +195,8 @@ s=s.replace("""    void stagger() {
         if(!Ui.prefs(getContext()).getBoolean("motion_enabled",true)){for(View item:items){item.setAlpha(1f);item.setTranslationY(0f);}return;}
         for (int i = 0; i < items.length; i++) {""")
 p.write_text(s,encoding="utf-8")
-print("Liquid Glass app-wide patch applied")
+gradle = root / "app/build.gradle"
+g = gradle.read_text(encoding="utf-8")
+g = g.replace("versionCode 2", "versionCode 3").replace("versionName '1.1'", "versionName '2.1'")
+gradle.write_text(g, encoding="utf-8")
+print("Liquid Glass app-wide patch applied; version 2.1")
