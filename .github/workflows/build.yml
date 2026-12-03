@@ -2,13 +2,9 @@ name: Build Kính Báo APK (Smart Island GPL-3.0)
 
 on:
   push:
-    branches: [main, kinhbao-smartisland-7.6.0]
-    paths:
-      - 'prepare_kinhbao.py'
-      - 'README.md'
-      - 'THIRD_PARTY_NOTICES.md'
-      - 'LICENSE'
-      - '.github/workflows/build.yml'
+    branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
