@@ -32,3 +32,5 @@ Android may restrict background services differently by manufacturer. Notificati
 This derivative is distributed under **GNU GPL v3.0**. See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The upstream copyright and license notices in source files are retained. Corresponding source and build scripts are available through this repository and the upstream source link.
 
 Kính Báo is provided without warranty. It is not affiliated with Apple or any phone manufacturer.
+
+Build workflow: [GitHub Actions](https://github.com/Khanhcute111/Giao-di-n/actions/workflows/build.yml).
