@@ -47,7 +47,7 @@ translations = {
     "app_subtitle": "Thông báo thông minh",
     "app_description": "Kính Báo mang đến trải nghiệm thông báo nổi thông minh, điều khiển tương tác và hoạt ảnh mượt mà.",
     "accessibility_service_label": "Dịch vụ Kính Báo",
-    "made_by": "Bản tùy biến và build bởi DK",
+    "made_by": "Giao diện và bản build bởi Duy Khánh",
     "tab_studio": "Trang chủ",
     "tab_position": "Bố cục",
     "tab_settings": "Cài đặt",
