@@ -152,7 +152,7 @@ translations = {
     "about": "Giới thiệu",
 }
 for key, value in translations.items():
-    pattern = re.compile(r'(<string\\s+name="' + re.escape(key) + r'">).*?(</string>)', re.S)
+    pattern = re.compile(r'(<string\s+name="' + re.escape(key) + r'">).*?(</string>)', re.S)
     vi_data, count = pattern.subn(lambda m: m.group(1) + value + m.group(2), vi_data, count=1)
 vi_file.write_text(vi_data, encoding="utf-8")
 
