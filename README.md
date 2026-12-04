@@ -34,3 +34,6 @@ This derivative is distributed under **GNU GPL v3.0**. See [LICENSE](LICENSE) an
 Kính Báo is provided without warranty. It is not affiliated with Apple or any phone manufacturer.
 
 Build workflow: [GitHub Actions](https://github.com/Khanhcute111/Giao-di-n/actions/workflows/build.yml).
+
+
+<!-- Rebuild trigger: Vietnamese interface credit update, 2026-12-04 -->
